@@ -1,8 +1,8 @@
 # Hi, I'm Nikhil Singla! <img src="/assets/waving_hand.gif?raw=true" alt="👋:" title="Hand-wave gif" width="3%" height="3%"/>
-**`Location: California` `Machine Learning Engineer` `Graduate Student`**
+**`Location: California` `Machine Learning Engineer`**
 
 * Writing code since 2016, I specialize in optimizations as a Software Developer/Machine Learning Engineer!
-* Graduate Student at the **University of Southern California**.
+* I graduated from the **University of Southern California** in May 2026 with an M.S. in Computer Science.
 * Contact: **[nsingla3.14@gmail.com](mailto:nsingla3.14@gmail.com)**
 
 ### 👉 Details About Me
@@ -87,7 +87,7 @@
   <a href="https://nikhil-singla.github.io/">
     <img src="/assets/Bulbasaur.png?raw=true" alt="Bulbasaur" title="Bulbasaur" width="120" height="120"/></a>
   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-  <a href="https://github.com/Nikhil-Singla/the-daily-grind/tree/main/leetcode">
+  <a href="https://github.com/Nikhil-Singla/problems-solved/tree/main/leetcode">
     <img src="/assets/Squirtle.png?raw=true" alt="Squirtle" title="Squirtle" width="100" height="100"/></a>
   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
   <a href="https://github.com/Nikhil-Singla/the-recreational-center">
